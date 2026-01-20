@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FE Workhops</title>
+    <meta name="description" content="Front-end workshops by Rise Academy">
+    <meta name="author" content="Sophia Ahuoyiza Abubakar">
+    <link href="style.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    
+
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <!-- Top Navigation -->
+    <nav class="max-w-4xl mx-auto mb-12 pixel-box p-4 flex justify-between items-center flex-wrap gap-4 sticky top-4 z-50">
+        <div class="flex items-center gap-2">
+            <span class="text-2xl">👾</span>
+            <span class="retro-font text-sm md:text-base font-bold">FE WORKSHOPS</span>
+        </div>
+        <div class="flex gap-4 text-lg items-center">
+            <a href="#" class="border-b-4 border-gray-800 pb-1 font-bold flex items-center gap-2">
+                <span class="text-yellow-500 animate-pulse">></span> WORKSHOP 01
+            </a>
+            <span class="text-gray-400 cursor-not-allowed hidden sm:inline">WORKSHOP 02</span>
+            <span class="text-gray-400 cursor-not-allowed hidden sm:inline">WORKSHOP 03</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-4xl mx-auto mb-12 text-center space-y-6">
+        <div class="inline-block bg-neutral-800 text-white px-4 py-2 retro-font text-xs mb-4">LEVEL 1</div>
+        <h1 class="text-2xl md:text-4xl leading-relaxed mb-4">API & SHELL SCRIPTING<br>FUNDAMENTALS</h1>
+        <p class="text-xl md:text-2xl text-neutral-600 max-w-2xl mx-auto">
+            Learn the building blocks of terminal mastery. <br>
+            <span class="text-sm bg-yellow-100 border-2 border-dashed border-neutral-400 px-2 py-1 mt-2 inline-block text-neutral-700">
+                NOTE: Concepts for your Weather Dashboard
+            </span>
+        </p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 max-w-3xl mx-auto">
+            <div class="pixel-box p-4 text-center">
+                <div class="text-sm font-bold mb-1">TIME</div>
+                <div class="text-2xl">90 MINS</div>
+            </div>
+            <div class="pixel-box p-4 text-center">
+                <div class="text-sm font-bold mb-1">FORMAT</div>
+                <div class="text-xl">LIVE CODE</div>
+            </div>
+            <div class="pixel-box p-4 text-center">
+                <div class="text-sm font-bold mb-1">GOAL</div>
+                <div class="text-xl">FOUNDATIONS</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto space-y-16">
+
+        <!-- Setup Section -->
+        <section class="pixel-box p-6 md:p-8">
+            <h2 class="text-lg md:text-xl mb-6 flex items-center gap-3">
+                <span class="bg-neutral-800 text-white w-8 h-8 flex items-center justify-center text-sm">00</span>
+                SETUP: GETTING STARTED
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="bg-white border-2 border-neutral-800 p-4">
+                    <h3 class="text-base mb-2">1. OPEN TERMINAL</h3>
+                    <ul class="list-disc list-inside space-y-2 text-lg">
+                        <li><strong class="bg-neutral-200 px-1">Mac:</strong> Cmd + Space, type "Terminal"</li>
+                        <li><strong class="bg-neutral-200 px-1">Linux:</strong> Ctrl + Alt + T</li>
+                        <li><strong class="bg-neutral-200 px-1">Windows:</strong> Git Bash</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-base mb-2">2. CREATE FOLDER</h3>
+                    <!-- Code Block -->
+                    <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800">
+                        <div class="terminal-header mb-2 text-neutral-800 font-bold text-sm">
+                            <div class="dot"></div><div class="dot"></div> terminal
+                        </div>
+                        <div class="p-4 pt-0 font-mono text-sm md:text-base relative group">
+                            <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+                            <pre class="overflow-x-auto whitespace-pre-wrap"># Make a new directory
+mkdir api-workshop
+cd api-workshop
+
+# Verify location
+pwd</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 1 -->
+        <section class="pixel-box p-6 md:p-8">
+            <h2 class="text-lg md:text-xl mb-6 flex items-center gap-3">
+                <span class="bg-neutral-800 text-white w-8 h-8 flex items-center justify-center text-sm">01</span>
+                MAKING API REQUESTS
+            </h2>
+            <p class="mb-6 text-lg">We'll use a free jokes API. Same concepts as weather data, just different content!</p>
+
+            <!-- Tabs/Steps -->
+            <div class="space-y-8">
+                <!-- Demo 1 -->
+                <article class="border-2 border-dashed border-neutral-400 p-4">
+                    <h3 class="text-base mb-4 font-bold">DEMO 1: THE BASICS</h3>
+                    <p class="mb-2">Create file: <code class="bg-neutral-200 px-1">joke_fetcher.sh</code></p>
+                    
+                    <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800">
+                        <div class="terminal-header mb-2 text-neutral-800 font-bold text-sm">
+                            <div class="dot"></div><div class="dot"></div> nano joke_fetcher.sh
+                        </div>
+                        <div class="p-4 pt-0 font-mono text-sm md:text-base relative group">
+                            <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+<pre class="overflow-x-auto whitespace-pre-wrap">#!/bin/bash
+
+echo "=== Random Joke Fetcher ==="
+echo ""
+
+# Fetch a random joke from the API
+curl -s "https://official-joke-api.appspot.com/random_joke"</pre>
+                        </div>
+                    </div>
+                    <div class="mt-4 bg-yellow-50 p-4 border-l-4 border-yellow-600 text-sm">
+                        <strong>KEY CONCEPT:</strong> <code class="text-red-600">curl -s</code> makes the request silently.
+                    </div>
+                </article>
+
+                <!-- Demo 2 -->
+                <article class="border-2 border-dashed border-neutral-400 p-4">
+                    <h3 class="text-base mb-4 font-bold">DEMO 2: PARSING JSON</h3>
+                    <p class="mb-2">Create file: <code class="bg-neutral-200 px-1">parse_joke.sh</code></p>
+                    
+                    <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800">
+                        <div class="terminal-header mb-2 text-neutral-800 font-bold text-sm">
+                            <div class="dot"></div><div class="dot"></div> nano parse_joke.sh
+                        </div>
+                        <div class="p-4 pt-0 font-mono text-sm md:text-base relative group">
+                            <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+<pre class="overflow-x-auto whitespace-pre-wrap">#!/bin/bash
+
+echo "Fetching a random joke..."
+
+# Store response
+response=$(curl -s "https://official-joke-api.appspot.com/random_joke")
+
+# Check for empty response
+if [ -z "$response" ]; then
+    echo "Error: No data received!"
+    exit 1
+fi
+
+# Parse JSON using grep and cut
+setup=$(echo "$response" | grep -o '"setup":"[^"]*"' | cut -d'"' -f4)
+punchline=$(echo "$response" | grep -o '"punchline":"[^"]*"' | cut -d'"' -f4)
+
+echo "Q: $setup"
+echo "A: $punchline"</pre>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Part 2 -->
+        <section class="pixel-box p-6 md:p-8">
+             <h2 class="text-lg md:text-xl mb-6 flex items-center gap-3">
+                <span class="bg-neutral-800 text-white w-8 h-8 flex items-center justify-center text-sm">02</span>
+                SYSTEM COMMANDS
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-base mb-2 font-bold underline decoration-2 underline-offset-4">RESOURCE INFO</h3>
+                    <p class="mb-2 text-sm">Create: <code class="bg-neutral-200 px-1">resource_info.sh</code></p>
+                    <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800 h-64 overflow-y-auto">
+                        <div class="p-4 font-mono text-xs md:text-sm relative group">
+                            <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+<pre class="whitespace-pre-wrap">#!/bin/bash
+
+echo "System Info:"
+echo "------------"
+
+# OS Info
+uname -s
+
+# CPU Cores
+nproc 2>/dev/null || echo "Unknown"
+
+# Memory (Linux)
+if [ -f /proc/meminfo ]; then
+    grep MemTotal /proc/meminfo
+fi
+
+# Top Processes
+ps aux --sort=-%mem | head -6</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-base mb-2 font-bold underline decoration-2 underline-offset-4">FILE EXPLORER</h3>
+                    <p class="mb-2 text-sm">Create: <code class="bg-neutral-200 px-1">file_explorer.sh</code></p>
+                    <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800 h-64 overflow-y-auto">
+                        <div class="p-4 font-mono text-xs md:text-sm relative group">
+                            <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+<pre class="whitespace-pre-wrap">#!/bin/bash
+
+echo "Current Dir:"
+pwd
+
+echo "Stats:"
+# Count files using pipe |
+echo "Files: $(ls -l | grep ^- | wc -l)"
+
+echo "Largest Files:"
+ls -lhS | grep ^- | head -5 | awk '{print $5, $9}'</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-6 bg-neutral-200 p-4 border-2 border-neutral-400">
+                <h4 class="font-bold mb-2">PRACTICE CHALLENGE</h4>
+                <p class="text-sm">Create <code class="bg-white px-1">my_info.sh</code> that displays your username, home directory, and total size of current folder.</p>
+            </div>
+        </section>
+
+        <!-- Part 3 -->
+        <section class="pixel-box p-6 md:p-8">
+             <h2 class="text-lg md:text-xl mb-6 flex items-center gap-3">
+                <span class="bg-neutral-800 text-white w-8 h-8 flex items-center justify-center text-sm">03</span>
+                INTERACTIVE MENUS
+            </h2>
+            <p class="mb-4">Using <code class="bg-neutral-200 px-1">while</code> loops and <code class="bg-neutral-200 px-1">case</code> statements.</p>
+
+            <div class="bg-neutral-900 text-gray-300 p-1 border-2 border-neutral-800">
+                <div class="terminal-header mb-2 text-neutral-800 font-bold text-sm">
+                    <div class="dot"></div><div class="dot"></div> nano calculator.sh
+                </div>
+                <div class="p-4 pt-0 font-mono text-sm md:text-base relative group">
+                    <button class="absolute top-0 right-0 bg-neutral-700 hover:bg-neutral-600 text-white px-2 py-1 text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="copyCode(this)">COPY</button>
+<pre class="overflow-x-auto whitespace-pre-wrap">#!/bin/bash
+
+while true; do
+    echo "1. Add"
+    echo "2. Exit"
+    read -p "Choice: " choice
+    
+    case $choice in
+        1)
+            read -p "Num 1: " n1
+            read -p "Num 2: " n2
+            echo "Sum: $((n1 + n2))"
+            ;;
+        2)
+            echo "Bye!"
+            exit 0
+            ;;
+        *)
+            echo "Invalid!"
+            ;;
+    esac
+done</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mini Project -->
+        <section class="pixel-box p-6 md:p-8 bg-neutral-800 text-neutral-200">
+            <h2 class="text-lg md:text-xl mb-6 flex items-center gap-3 text-white">
+                <span class="bg-white text-black w-8 h-8 flex items-center justify-center text-sm">04</span>
+                MINI PROJECT: FACT FETCHER
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-yellow-400 mb-4">THE MISSION</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-2"><span class="text-yellow-400">></span> Create a menu with 3 options</li>
+                        <li class="flex gap-2"><span class="text-yellow-400">></span> Fetch from uselessfacts.jsph.pl</li>
+                        <li class="flex gap-2"><span class="text-yellow-400">></span> Parse the "text" JSON field</li>
+                        <li class="flex gap-2"><span class="text-yellow-400">></span> Loop until user exits</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-neutral-900 p-4 border-2 border-neutral-600 font-mono text-sm">
+                    <div class="text-green-500 mb-2">Starter Template:</div>
+                    <pre class="text-gray-400 whitespace-pre-wrap">
+get_fact() {
+   # TODO: Fetch & Parse
+   echo "Fetching..."
+}
+
+while true; do
+   # TODO: Menu Loop
+done</pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Summary -->
+        <section class="max-w-2xl mx-auto text-center space-y-6 pt-8">
+            <h2 class="retro-font text-xl">WORKSHOP COMPLETE!</h2>
+            <p>You have the tools. Now go build your weather dashboard.</p>
+            <div class="flex justify-center gap-4 text-sm font-bold flex-wrap">
+                <div class="pixel-box px-4 py-2">CURL</div>
+                <div class="pixel-box px-4 py-2">GREP</div>
+                <div class="pixel-box px-4 py-2">LOOPS</div>
+                <div class="pixel-box px-4 py-2">VARS</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 text-center text-neutral-500 text-sm pb-8">
+        <p>&copy; 2026 RISE ACADEMY FE WORKSHOPS by SOPHIA AHUOYIZA ABUBAKAR<span class="blink">_</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
